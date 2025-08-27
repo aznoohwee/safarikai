@@ -6,7 +6,13 @@
 //  Copyright © 2016 ashchan.com. All rights reserved.
 //
 
+#import <Foundation/Foundation.h>
+
+#if TARGET_OS_OSX
 #import <Cocoa/Cocoa.h>
+#elif TARGET_OS_IOS
+#import <UIKit/UIKit.h>
+#endif
 
 //! Project version number for SafarikaiEngine.
 FOUNDATION_EXPORT double SafarikaiEngineVersionNumber;
